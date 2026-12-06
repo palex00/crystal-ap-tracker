@@ -5159,7 +5159,7 @@
                         "x": 224,
                         "y": 600,
                         "restrict_visibility_rules": [
-                            "er_gate_off"
+                            "er_dungeon_off, er_gate_off"
                         ]
                     },
                     {
@@ -5167,7 +5167,91 @@
                         "x": 24,
                         "y": 88,
                         "restrict_visibility_rules": [
-                            "er_dungeon_off"
+                            "er_gate_off, er_dungeon_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Route 34​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Route 34/TM12 from Woman in Gate",
+                        "name": "TM12 from Woman in Gate"
+                    },
+                    {
+                        "ref": "JohtoKanto/Route 34/Ilex Forest North Entrance                                                                 ",
+                        "name": "Ilex Forest North Entrance                                                                 "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Route34",
+                        "x": 224,
+                        "y": 600,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_on, er_gate_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Route 34​​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Route 34/TM12 from Woman in Gate",
+                        "name": "TM12 from Woman in Gate"
+                    },
+                    {
+                        "ref": "JohtoKanto/Route 34/Route 34-Ilex Forest Gate North Exit                                                 ",
+                        "name": "Route 34-Ilex Forest Gate North Exit                                                 "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IlexForest",
+                        "x": 24,
+                        "y": 88,
+                        "restrict_visibility_rules": [
+                            "er_gate_on, er_dungeon_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Azalea Town​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Azalea Town/Ilex Forest South Entrance                                                                 ",
+                        "name": "Ilex Forest South Entrance                                                                 "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AzaleaTown",
+                        "x": 40,
+                        "y": 176,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_on, er_gate_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Azalea Town​​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Azalea Town/Azalea-Ilex Forest Gate East Exit                                                       ",
+                        "name": "Azalea-Ilex Forest Gate East Exit                                                       "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IlexForest",
+                        "x": 56,
+                        "y": 688,
+                        "restrict_visibility_rules": [
+                            "er_gate_on, er_dungeon_off"
                         ]
                     }
                 ]
