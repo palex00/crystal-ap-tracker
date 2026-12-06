@@ -34493,7 +34493,7 @@
                             "show_signs, goal_unown_on, ^$uncleared|JohtoKanto/Seafoam Islands/Gym Sign"
                         ],
                         "access_rules": [
-                            "^$CanReach|REGION_ROUTE_20, ^$unownsign|Route20CinnabarGym"
+                            "^$CanReach|REGION_ROUTE_20:SEAFOAM, ^$unownsign|Route20CinnabarGym"
                         ]
                     }
                 ],
