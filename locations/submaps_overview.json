@@ -1506,7 +1506,38 @@
                         "x": 40,
                         "y": 88,
                         "restrict_visibility_rules": [
-                            "er_dungeon_off"
+                            "er_dungeon_interior_off, er_dungeon_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Dark Cave Blackthorn Entrance​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Dark Cave Blackthorn Entrance/Blackglasses from Man",
+                        "name": "Blackglasses from Man"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Blackthorn Entrance/Southwest Item",
+                        "name": "Southwest Item"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Blackthorn Entrance/Southeast Item",
+                        "name": "Southeast Item"
+                    },
+                    {
+                        "name": "Dark Cave (Blackthorn Side) South Exit                                            ",
+                        "ref": "JohtoKanto/Dark Cave Blackthorn Entrance/Dark Cave (Blackthorn Side) South Exit                                            "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Route45North",
+                        "x": 40,
+                        "y": 88,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_interior_on, er_dungeon_off"
                         ]
                     }
                 ]
@@ -1541,7 +1572,46 @@
                         "x": 552,
                         "y": 88,
                         "restrict_visibility_rules": [
-                            "er_dungeon_off"
+                            "er_dungeon_interior_off, er_dungeon_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Dark Cave Violet Entrance​​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Hidden Item",
+                        "name": "Hidden Item"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Southeast Item (Left)",
+                        "name": "Southeast Item (Left)"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Southeast Item (Right)",
+                        "name": "Southeast Item (Right)"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Northeast Item",
+                        "name": "Northeast Item"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/West Item",
+                        "name": "West Item"
+                    },
+                    {
+                        "name": "Dark Cave (Violet Side) North Exit                                                    ",
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Dark Cave (Violet Side) North Exit                                                    "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Route31",
+                        "x": 552,
+                        "y": 88,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_interior_on, er_dungeon_off"
                         ]
                     }
                 ]
@@ -1576,7 +1646,46 @@
                         "x": 232,
                         "y": 88,
                         "restrict_visibility_rules": [
-                            "er_dungeon_off"
+                            "er_dungeon_interior_off, er_dungeon_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Dark Cave Violet Entrance​​​",
+                "sections": [
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/West Item",
+                        "name": "West Item"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Hidden Item",
+                        "name": "Hidden Item"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Northeast Item",
+                        "name": "Northeast Item"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Southeast Item (Right)",
+                        "name": "Southeast Item (Right)"
+                    },
+                    {
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Southeast Item (Left)",
+                        "name": "Southeast Item (Left)"
+                    },
+                    {
+                        "name": "Dark Cave (Violet Side) North Exit                                                    ",
+                        "ref": "JohtoKanto/Dark Cave Violet Entrance/Dark Cave (Violet Side) North Exit                                                    "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Route46",
+                        "x": 232,
+                        "y": 88,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_interior_on, er_dungeon_off"
                         ]
                     }
                 ]
@@ -7553,6 +7662,63 @@
                         "y": 184,
                         "restrict_visibility_rules": [
                             "er_building_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Red's House",
+                "sections": [
+                    {
+                        "name": "Red's House 1F Stairs                                                                         ",
+                        "ref": "JohtoKanto/Pallet Town/Red's House 1F Stairs                                                                         "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "PalletTown",
+                        "x": 88,
+                        "y": 88,
+                        "restrict_visibility_rules": [
+                            "er_building_interior_on, er_building_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Olivine Port Passage",
+                "sections": [
+                    {
+                        "name": "Olivine Port Passage Stairs                                                                ",
+                        "ref": "JohtoKanto/Olivine City/Olivine Port Passage Stairs                                                                "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OlivineCity",
+                        "x": 320,
+                        "y": 440,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_interior_on, er_dungeon_off"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Vermilion Port Passage",
+                "sections": [
+                    {
+                        "name": "Vermilion Port Passage Stairs                                                            ",
+                        "ref": "JohtoKanto/Vermilion City/Vermilion Port Passage Stairs                                                            "
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "VermilionCity",
+                        "x": 320,
+                        "y": 504,
+                        "restrict_visibility_rules": [
+                            "er_dungeon_interior_on, er_dungeon_off"
                         ]
                     }
                 ]
