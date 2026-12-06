@@ -16144,25 +16144,14 @@
                 "name": "Route 42",
                 "sections": [
                     {
-                        "name": "Mount Mortar Center Entrance                                                           ",
-                        "hosted_item": "REGION_ROUTE_42:CENTER -> REGION_MOUNT_MORTAR_1F_OUTSIDE:SOUTH",
+                        "name": "Route 42 Gate East Entrance                                                              ",
+                        "hosted_item": "REGION_ROUTE_42:WEST -> REGION_ROUTE_42_ECRUTEAK_GATE",
                         "clear_as_group": false,
                         "access_rules": [
-                            "^$CanReach|REGION_ROUTE_42:CENTER"
+                            "^$CanReach|REGION_ROUTE_42:WEST"
                         ],
                         "visibility_rules": [
-                            "show_entrances, er_dungeon_on"
-                        ]
-                    },
-                    {
-                        "name": "Mount Mortar East Entrance                                                               ",
-                        "hosted_item": "REGION_ROUTE_42:EAST -> REGION_MOUNT_MORTAR_1F_OUTSIDE:SOUTHEAST:ENTRANCE",
-                        "clear_as_group": false,
-                        "access_rules": [
-                            "^$CanReach|REGION_ROUTE_42:EAST"
-                        ],
-                        "visibility_rules": [
-                            "show_entrances, er_dungeon_on"
+                            "show_entrances, er_gate_on"
                         ]
                     },
                     {
@@ -16174,17 +16163,6 @@
                         ],
                         "visibility_rules": [
                             "show_entrances, er_dungeon_on"
-                        ]
-                    },
-                    {
-                        "name": "Route 42 Gate East Entrance                                                              ",
-                        "hosted_item": "REGION_ROUTE_42:WEST -> REGION_ROUTE_42_ECRUTEAK_GATE",
-                        "clear_as_group": false,
-                        "access_rules": [
-                            "^$CanReach|REGION_ROUTE_42:WEST"
-                        ],
-                        "visibility_rules": [
-                            "show_entrances, er_gate_on"
                         ]
                     },
                     {
@@ -16206,6 +16184,39 @@
                         ],
                         "chest_unopened_img": "images/items/hidden_item.png",
                         "chest_opened_img": "images/items/hidden_item_open.png"
+                    },
+                    {
+                        "name": "West Sign",
+                        "chest_unopened_img": "images/other/unownsign.png",
+                        "chest_opened_img": "images/other/unownsign_bw.png",
+                        "visibility_rules": [
+                            "show_signs, goal_unown_on, ^$uncleared|JohtoKanto/Route 42/West Sign"
+                        ],
+                        "access_rules": [
+                            "^$CanReach|REGION_ROUTE_42:WEST, ^$unownsign|Route42Sign1"
+                        ]
+                    },
+                    {
+                        "name": "Mount Mortar West Entrance Sign",
+                        "chest_unopened_img": "images/other/unownsign.png",
+                        "chest_opened_img": "images/other/unownsign_bw.png",
+                        "visibility_rules": [
+                            "show_signs, goal_unown_on, ^$uncleared|JohtoKanto/Route 42/Mount Mortar West Entrance Sign"
+                        ],
+                        "access_rules": [
+                            "^$CanReach|REGION_ROUTE_42:WEST, ^$unownsign|MtMortarSign1"
+                        ]
+                    },
+                    {
+                        "name": "Mount Mortar Center Entrance                                                           ",
+                        "hosted_item": "REGION_ROUTE_42:CENTER -> REGION_MOUNT_MORTAR_1F_OUTSIDE:SOUTH",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|REGION_ROUTE_42:CENTER"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, er_dungeon_on"
+                        ]
                     },
                     {
                         "name": "Item across Water",
@@ -16288,6 +16299,17 @@
                             "^$CanReach|REGION_ROUTE_42:CENTERFRUIT"
                         ],
                         "hosted_item": "YLW_APRICORN_hosted"
+                    },
+                    {
+                        "name": "Mount Mortar East Entrance                                                               ",
+                        "hosted_item": "REGION_ROUTE_42:EAST -> REGION_MOUNT_MORTAR_1F_OUTSIDE:SOUTHEAST:ENTRANCE",
+                        "clear_as_group": false,
+                        "access_rules": [
+                            "^$CanReach|REGION_ROUTE_42:EAST"
+                        ],
+                        "visibility_rules": [
+                            "show_entrances, er_dungeon_on"
+                        ]
                     },
                     {
                         "name": "Fisher Tully",
@@ -16393,28 +16415,6 @@
                         ],
                         "access_rules": [
                             "^$CanReach|REGION_ROUTE_42:EAST, $can_cut_johto"
-                        ]
-                    },
-                    {
-                        "name": "West Sign",
-                        "chest_unopened_img": "images/other/unownsign.png",
-                        "chest_opened_img": "images/other/unownsign_bw.png",
-                        "visibility_rules": [
-                            "show_signs, goal_unown_on, ^$uncleared|JohtoKanto/Route 42/West Sign"
-                        ],
-                        "access_rules": [
-                            "^$CanReach|REGION_ROUTE_42:WEST, ^$unownsign|Route42Sign1"
-                        ]
-                    },
-                    {
-                        "name": "Mount Mortar West Entrance Sign",
-                        "chest_unopened_img": "images/other/unownsign.png",
-                        "chest_opened_img": "images/other/unownsign_bw.png",
-                        "visibility_rules": [
-                            "show_signs, goal_unown_on, ^$uncleared|JohtoKanto/Route 42/Mount Mortar West Entrance Sign"
-                        ],
-                        "access_rules": [
-                            "^$CanReach|REGION_ROUTE_42:WEST, ^$unownsign|MtMortarSign1"
                         ]
                     },
                     {
