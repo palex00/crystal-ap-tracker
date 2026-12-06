@@ -317,7 +317,7 @@
                 "inherit_codes": false
             },
             {
-                "name": "Mark off shops after you checked them, even if they might still contain progression items",
+                "name": "Mark off shops after you checked them, except for hinted progression items",
                 "img": "/images/shopsanity/pokedollar.png",
                 "img_mods": "overlay|/images/tools/auto.png",
                 "codes": "auto_shop_markoff, auto_shop_markoff_true",

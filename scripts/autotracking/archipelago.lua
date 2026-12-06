@@ -536,6 +536,7 @@ function onNotify(key, value, old_value)
             SAVED_HINTS = value
             updateHints()
             updatePokemon()
+            updateShops()
         elseif key == IDs.SHOP_J then
             updateShopEvents("J", value)
         elseif key == IDs.SHOP_K then
@@ -620,10 +621,21 @@ end
 
 function updateShops()
     if has("auto_shop_markoff_false") then return end
-    
+
+    local unbought = {}
+    for _, location in pairs(SHOP_MAPPING) do
+        unbought[location] = 0
+    end
+    for _, hint in ipairs(SAVED_HINTS) do
+        local location = LOCATION_MAPPING[hint.location]
+        if hint.finding_player == PLAYER_ID and not hint.found and hint.item_flags & 1 == 1 and unbought[location] then
+            unbought[location] = unbought[location] + 1
+        end
+    end
+
     for event, location in pairs(SHOP_MAPPING) do
         if has(event) then
-            Tracker:FindObjectForCode(location).AvailableChestCount = 0
+            Tracker:FindObjectForCode(location).AvailableChestCount = unbought[location]
         end
     end
 end
