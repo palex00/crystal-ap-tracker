@@ -40,6 +40,30 @@ local HOME = nil
 
 local FLY_HOPS = {}
 
+local RED_WARP_EXIT
+for _, exit in pairs(REGION_SILVER_CAVE_ROOM_3.exits) do
+    if exit[1] == REGION_SILVER_CAVE_OUTSIDE then
+        RED_WARP_EXIT = exit
+    end
+end
+
+local KANTO_DARK_AREAS = { diglettscave = true, mountmoon = true, rocktunnel = true }
+
+--- The dark-area nodes the player can't light right now, whatever the Flash/dark settings.
+---@return table<table, boolean>
+local function UnlitDarkNodes()
+    local lit = { johto = can_use_flash("johto"), kanto = can_use_flash("kanto") }
+    local nodes = {}
+    for area, regions in pairs(DARK_AREA_REGIONS) do
+        if not lit[KANTO_DARK_AREAS[area] and "kanto" or "johto"] then
+            for _, name in ipairs(regions) do
+                nodes[NAMED_NODES[name]] = true
+            end
+        end
+    end
+    return nodes
+end
+
 --- The starting-town region for this seed: the single Entry_point exit whose start_town_*
 --- rule currently passes. Derived from the structural entry edges in connections.lua so there
 --- is one source of truth. Returns nil if no start town is set yet.
@@ -88,14 +112,19 @@ end
 ---@param start table
 ---@param finish table
 ---@param level integer  the lowest access level an edge may have
+---@param avoid table<table, boolean>|nil  nodes the route may not pass through (finish excepted);
+---       when given, the Beat Red warp is skipped too
 ---@return table[]|nil  the hops { label, token } from start to finish, or nil if unreachable
-local function FindPath(start, finish, level)
+local function FindPath(start, finish, level, avoid)
     -- node -> { node = previous node, label, token } of the hop that first reached it
     local prev = { [start] = false }
     local queue = { start }
     local head = 1
 
     local function step(node, target, label, token)
+        if avoid and avoid[target] and target ~= finish then
+            return
+        end
         if prev[target] == nil then
             prev[target] = { node = node, label = label or "", token = token }
             queue[#queue + 1] = target
@@ -113,7 +142,8 @@ local function FindPath(start, finish, level)
             elseif exit[7] then
                 target = FlyDetourTarget(exit[7])
             end
-            if prev[target] == nil and target:accessibility() > ACCESS_SEQUENCEBREAK - 1 then
+            if prev[target] == nil and not (avoid and exit == RED_WARP_EXIT)
+                and target:accessibility() > ACCESS_SEQUENCEBREAK - 1 then
                 local access = exit[2](target.keys)
                 if type(access) == "boolean" then
                     access = A(access)
@@ -284,10 +314,11 @@ function GetRoute(start, finish, first_label)
 
     HOME = HomeRegion()
 
+    local avoid = UnlitDarkNodes()
     local hops
     for _, level in ipairs({ ACCESS_NORMAL, ACCESS_SEQUENCEBREAK }) do
         FLY_HOPS = ReachableFlyHops(level)
-        hops = FindPath(start, finish, level)
+        hops = FindPath(start, finish, level, avoid) or FindPath(start, finish, level)
         if hops then
             break
         end
