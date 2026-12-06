@@ -579,9 +579,9 @@ ENTRANCE_REGISTRY = {
     },
     ["REGION_CELADON_MANSION_ROOF:EAST -> REGION_CELADON_MANSION_3F"] = {
         ids = {2594},
-        pretty = "Celadon Mansion Roof RIght Stairs",
+        pretty = "Celadon Mansion Roof Right Stairs",
         tab = {"Kanto Cities", "Celadon City", "Mansion", "Roof"},
-        section = "@JohtoKanto/Celadon City/Celadon Mansion Roof RIght Stairs                                                    ",
+        section = "@JohtoKanto/Celadon City/Celadon Mansion Roof Right Stairs                                                    ",
     },
     ["REGION_CELADON_MANSION_ROOF:WEST -> REGION_CELADON_MANSION_3F:STAIRWELL"] = {
         ids = {2593},
